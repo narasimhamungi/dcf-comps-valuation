@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "valuationlab"
 version = "0.2.0"
-description = "Integrated DCF / trading comparables / precedent transactions / segment-weighted SOTP valuation engine, built on Trellis's validated 3-statement forecasts."
+description = "DCF, trading comparables, precedent transactions and a segment sum-of-the-parts on SEC-derived financials."
 requires-python = ">=3.10"
 dependencies = [
     "trellis @ git+https://github.com/narasimhamungi/trellis.git@v0.2.0",
@@ -13,7 +13,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=8.0", "ruff>=0.4"]
+dev = ["pytest>=8.0", "ruff>=0.4", "matplotlib>=3.7"]
 live = ["yfinance>=0.2.40"]
 
 [tool.setuptools.packages.find]
