@@ -32,7 +32,7 @@ jobs:
       - name: Check out Trellis
         uses: actions/checkout@v4
         with:
-          repository: narasimhamungi/trellis
+          repository: narasimhamungi/sec-three-statement-model
           path: _trellis
       - run: pip install ./_trellis pytest
       - name: Verify the integration contract

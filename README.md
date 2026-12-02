@@ -1,10 +1,10 @@
 # DCF, trading comps and precedents for Johnson & Johnson
 
-[![CI](https://github.com/narasimhamungi/valuationlab/actions/workflows/ci.yml/badge.svg)](https://github.com/narasimhamungi/valuationlab/actions/workflows/ci.yml)
+[![CI](https://github.com/narasimhamungi/dcf-comps-valuation/actions/workflows/ci.yml/badge.svg)](https://github.com/narasimhamungi/dcf-comps-valuation/actions/workflows/ci.yml)
 
 Runs a DCF, trading comparables, precedent transactions and a segment sum-of-the-parts on Johnson & Johnson from the same SEC-derived financials, then tests each method for whether it is fit to anchor a conclusion instead of averaging them into one number. On the committed FY2025 data none of the three is: the DCF is 82% terminal value, the pharma peers span 3.0x on EV/EBITDA, and the two sourced precedents sit 2.6x apart. The MedTech segment, valued against its own peers, is the one part that holds up.
 
-Financial statements and the five-year forecast come from [Trellis](https://github.com/narasimhamungi/trellis) (SEC EDGAR XBRL), installed as a package. The Python package here is `valuationlab`.
+Financial statements and the five-year forecast come from [sec-three-statement-model](https://github.com/narasimhamungi/sec-three-statement-model) (SEC EDGAR XBRL), installed as a package. The Python package here is `valuationlab`.
 
 [![One-page overview](docs/overview.png)](docs/overview.pdf)
 
@@ -48,7 +48,7 @@ fitness verdicts above still stand, both sets have four peers, so the monotonici
 ,  but the threshold should not be quoted as a clean test in isolation.
 
 Measured and reproducible in
-[EquityResearch](https://github.com/narasimhamungi/equityresearch):
+[jnj-initiation-report](https://github.com/narasimhamungi/jnj-initiation-report):
 `python scripts/check_dispersion.py --live`.
 
 **The MedTech segment clears every structural test on its own.**

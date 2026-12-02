@@ -227,7 +227,7 @@ Set the repository secret `TRELLIS_USER_AGENT` for the integration job.
 To run the integration tests locally:
 
 ```bash
-pip install -e ".[dev]" git+https://github.com/narasimhamungi/trellis.git
+pip install -e ".[dev]" git+https://github.com/narasimhamungi/sec-three-statement-model.git
 export TRELLIS_USER_AGENT="Your Name your@email.com"
 PYTHONPATH=src pytest tests/integration -v
 ```
